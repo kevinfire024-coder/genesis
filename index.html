@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>摺維者：創世構型｜電影募資與招募</title>
+<link rel="stylesheet" href="film.css"><script defer src="film.js"></script></head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#top"><i></i>摺維者</a>
+<nav><a href="#about">電影介紹</a><a href="#fund">募資計畫</a><a href="#crew">劇組招募</a><a href="#radio">角色通訊</a></nav>
+<button id="share"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98m0-10.98-6.83 3.98"/></svg>分享計畫</button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<small>THE FOLDED DIMENSION : GENESIS</small>
+<h1>摺維者<span>創世構型</span></h1>
+<p>如果存在只是某種穩定的振動，<br>那麼死亡，是否只是構型的改變？</p>
+<div class="actions"><a class="btn" href="#fund">參與募資 <b>↗</b></a><a class="btn outline" href="#crew">加入劇組 <b>↗</b></a></div>
+</div></section>
+<section class="status"><div class="wrap">
+<div class="meter"><div class="line"><strong>首輪開發募資</strong><em id="pct"></em></div>
+<progress value="0" max="100" aria-label="募資進度"></progress>
+<div class="line"><span>已確認 <span id="sum"></span></span><span>目標 <span id="target"></span></span></div></div>
+<div class="metric">開發週期<strong>12 <sub>週</sub></strong></div>
+<div class="metric">招募職位<strong>06 <sub>項</sub></strong></div>
+<div class="metric">目前階段<strong>企劃開發</strong></div>
+</div></section>
+<div class="wrap">
+<section id="about" class="row"><div><small>01　/　THE FILM</small><h2>電影介紹</h2><a class="link" href="/proposal.pdf" target="_blank">閱讀完整企劃書 PDF ↗</a></div>
+<div><h3>他造出了鑽石，機器卻還給他父親的戒指。</h3>
+<p>2087 年，物理學家林澈改變維度的幾何構型，讓真空釋出能量。只要改變能量振動的方式，石墨就能化為鑽石。</p>
+<p>深夜，停機的實驗艙落下一枚銀戒指。內側刻著十五年前失蹤的父親留給他的話。當林澈終於聽見父親的聲音，整座城市卻開始瓦解。</p>
+<small>華語原創科幻　 /　懸疑劇情　 /　預計 135 分鐘</small></div></section>
+<section id="fund" class="row"><div><small>02　/　FUNDING</small><h2>募資計畫</h2><button class="btn" data-mode="合作">登記合作意向 <b>↗</b></button></div>
+<div><h3>首輪目標 NT$ 600 萬</h3><p>用 12 週完成長片劇本初稿與 90 秒概念短片，驗證物質生成的視覺效果。歡迎合製、品牌及資源合作洽談。目前只收集意向，不收款，登記不計入募資進度。</p>
+<div class="cost">概念短片 <span>240 萬</span></div><div class="cost">劇本與圍讀<span>180 萬</span></div><div class="cost">視覺設計與預演<span>100 萬</span></div><div class="cost">製片估價與權利盤點<span>50 萬</span></div><div class="cost">試看與修訂<span>30 萬</span></div>
+<p>全片總預算試算 3 億元，已含首輪開發費。製作占 78%、<em>行銷與發行準備占 15%（4,500 萬元）</em>、預備金占 7%。</p></div></section>
+<section id="crew" class="row"><div><small>03　/　CREW</small><h2>劇組招募</h2><p>臺灣製作・首輪開發<br>合作期程與報酬依職位另議</p></div><div id="roles"></div></section>
+<section id="radio" class="row"><div><small>04　/　TRANSMISSION</small><h2>角色通訊</h2></div><div><h3>「澈……你終於……聽見了。」</h3><p>實驗艙已經斷電。從戒指傳來的訊號，你會交給誰？</p><div id="choices"></div><p id="reply" aria-live="polite"></p></div></section>
+</div></main>
+<footer class="wrap">摺維者：創世構型　 /　 THE FOLDED DIMENSION : GENESIS <a href="#top">回頂端 ↑</a></footer>
+<dialog><button class="close" aria-label="關閉">×</button><h2 id="heading"></h2><form>
+<label>姓名或單位<input name="name" required maxlength="70" autocomplete="name" pattern=".*\S.*"></label>
+<label>聯絡信箱<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
+<label id="portfolio">作品集連結（選填）<input type="url" name="url" placeholder="https://" maxlength="350"></label>
+<label><span id="label"></span><textarea name="note" required maxlength="1200" rows="4"></textarea></label>
+<label><input type="checkbox" required> 同意劇組保存上述資料，僅用於本次洽談與聯繫。</label>
+<button class="btn">送出登記 ↗</button></form><p id="msg" role="status"></p></dialog>
+</body></html>
